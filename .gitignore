@@ -1,0 +1,33 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Telegram sessions and credentials
+*.session
+*.session-journal
+sessions/
+telegram-sessions/
+
+# Private user data and generated files
+storage/
+uploads/
+exports/
+*.zip
+*.csv
+*.xlsx
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+
+# Operating system and editor
+.DS_Store
+Thumbs.db
+.vscode/
